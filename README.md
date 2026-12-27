@@ -24,7 +24,7 @@ Terraform atom that subscribes an endpoint (SQS queue, Lambda function, email, H
 
 ```hcl
 module "sns_subscription" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-sns-topic-subscription-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-sns-topic-subscription-aws.git?ref=v1.1.0"
 
   namespace = "eg"
   stage     = "prod"
